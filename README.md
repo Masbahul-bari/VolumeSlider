@@ -4,6 +4,10 @@ A lightweight Android app that turns the edge of your screen into a volume slide
 touch strip that floats over every app, so you can change the volume without reaching for the
 hardware buttons.
 
+<p align="center">
+  <img src="docs/preview.gif" alt="Edge Volume Slider preview: sliding a finger along the screen edge raises and lowers the volume" width="320">
+</p>
+
 Swipe **up** on the left edge of your Android screen to raise the volume, swipe **down** to lower it.
 Works over every app. Kotlin, no third-party libraries, Android 8.0+ (API 26).
 
@@ -16,7 +20,7 @@ Works over every app. Kotlin, no third-party libraries, Android 8.0+ (API 26).
 
 ## Build & install
 1. Install **Android Studio** (it bundles the JDK and Android SDK).
-2. *File → Open…* and pick the `D:\VolumeSlider` folder. Let Gradle sync. If it asks to create the
+2. *File → Open…* and pick the `\VolumeSlider` folder. Let Gradle sync. If it asks to create the
    Gradle wrapper, accept.
 3. Plug in your phone with **USB debugging** turned on (Settings → About phone → tap *Build number*
    7×, then Developer options → USB debugging).
