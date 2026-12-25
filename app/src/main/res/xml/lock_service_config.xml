@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Listens to no events and reads no window content; it only performs the lock action.
+     isAccessibilityTool: an on-screen alternative to the power button (like the system
+     Accessibility Menu's "Lock screen"). It also keeps the service allowed under Android
+     Advanced Protection, which disables every accessibility service that isn't a tool. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeAnnouncement"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/lock_service_description"
+    android:isAccessibilityTool="true"
+    android:notificationTimeout="0" />

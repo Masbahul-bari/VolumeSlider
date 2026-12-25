@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Edge Volume Slider</string>
+    <string name="intro">Swipe UP on the screen edge to raise the volume, swipe DOWN to lower it. Works on top of any app.</string>
+    <string name="permission_ok">✓ \"Display over other apps\" permission granted</string>
+    <string name="permission_missing">✗ \"Display over other apps\" permission is required</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="restricted_help">Seeing \"App was denied access\" / \"Restricted setting\"? Android blocks this permission for apps installed from an APK file. Fix:\n1. Tap \"Open App info\" below\n2. Tap the ⋮ menu (top-right) → \"Allow restricted settings\" and confirm\n3. Come back and tap \"Grant permission\" again</string>
+    <string name="open_app_info">Open App info</string>
+    <string name="battery_allow">Allow running in background</string>
+    <string name="battery_ok">✓ Background running allowed</string>
+    <string name="background_help">Realme / Oppo / OnePlus / Xiaomi: also open App info → Battery usage → turn ON "Allow background activity" and "Allow auto launch". In Recent apps, you can long-press this app → Lock so it is never closed.</string>
+    <string name="enable">Enable edge slider</string>
+
+    <string name="section_side">Screen edge</string>
+    <string name="left">Left</string>
+    <string name="right">Right</string>
+
+    <string name="section_stream">Volume to control</string>
+    <string name="stream_media">Media (music, video, games)</string>
+    <string name="stream_ring">Ringtone</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_call">Call</string>
+
+    <string name="section_tuning">Tuning</string>
+    <string name="label_width">Strip width: %1$d dp</string>
+    <string name="label_height">Strip height: %1$d%% of screen</string>
+    <string name="label_step">Swipe distance per volume step: %1$d dp (lower = more sensitive)</string>
+    <string name="show_handle">Show a faint handle on the edge</string>
+    <string name="show_indicator">Show app volume bar (may differ from Realme/Samsung panel %)</string>
+    <string name="show_system_ui">Show the system volume panel while sliding</string>
+    <string name="haptics">Vibrate on each volume step</string>
+
+    <string name="section_lock">Lock button</string>
+    <string name="double_tap_lock">Show floating lock button (double-tap it to lock, drag to move)</string>
+    <string name="bubble_description">Lock screen. Double-tap to lock.</string>
+    <string name="lock_ok">✓ Lock service is on</string>
+    <string name="lock_missing">✗ Turn on \"Edge Volume Slider – screen lock\" in Accessibility to use this</string>
+    <string name="open_accessibility">Open Accessibility settings</string>
+    <string name="section_wake">Double-tap to wake</string>
+    <string name="tap_to_wake">Double-tap the screen while it is off to turn it on</string>
+    <string name="wake_help">Uses the phone\'s low-power tap sensor. Tap firmly in the middle of the screen and keep your hand away from the top edge (the proximity sensor blocks taps when covered). For double-tap only, turn OFF Settings → Display → Lock screen → \"Tap to check phone\", otherwise one tap also wakes the phone.</string>
+    <string name="wake_unsupported">This phone has no tap sensor that apps can use, so double-tap to wake is not available.</string>
+    <string name="lock_service_label">Edge Volume Slider – screen lock</string>
+    <string name="lock_service_description">Locks the screen when you double-tap the floating lock button. This service reads no screen content and no events.</string>
+    <string name="lock_needs_service">Turn on the Edge Volume Slider screen-lock service in Accessibility settings</string>
+
+    <string name="channel_name">Edge slider running</string>
+    <string name="notif_title">Edge Volume Slider is active</string>
+    <string name="notif_text">Swipe the screen edge to change volume</string>
+    <string name="stop">Stop</string>
+</resources>
